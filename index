@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Sitio en Railway</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-image: url("fondo.jpg");
+            background-size: cover;
+            background-position: center;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+            background: rgba(255, 255, 255, 0.85);
+            padding: 20px;
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            padding: 15px 0;
+            border-bottom: 2px solid #ccc;
+        }
+
+        header img {
+            width: 110px;
+            margin-right: 15px;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding: 20px 0;
+            border-top: 2px solid #ccc;
+            font-size: 14px;
+            background: rgba(0,0,0,0.1);
+        }
+
+        a {
+            font-size: 20px;
+            color: #0077cc;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- HEADER -->
+        <header>
+            <img src="logo.jpg" alt="Logo del sitio">
+            <h1>Bienvenido a mi sitio web</h1>
+        </header>
+
+        <!-- BODY -->
+        <main>
+            <h2>Video recomendado</h2>
+            <p>Haz clic en el siguiente enlace para ver el video:</p>
+
+            <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank">
+                Ver video en streaming
+            </a>
+        </main>
+
+        <!-- FOOTER -->
+        <footer>
+            <p><strong>Curso:</strong> Conceptualización de servicios en la nube</p>
+            <p><strong>Nombre:</strong> Michelle Alcantara del Real</p>
+            <p><strong>Código:</strong> 2158415058 </p>
+            <p><strong>Correo:</strong> michelle.alcantara23b@udgvirtual.udg.mx</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
